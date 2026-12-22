@@ -1,6 +1,7 @@
 @font-face{font-family:"Open Sans";src:url(open-sans.woff2) format("woff2");font-weight:300 800;font-display:swap}
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html{-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.5 "Open Sans",system-ui,sans-serif;min-height:100dvh}
 header img{display:block;width:min(100%,300px);height:auto}

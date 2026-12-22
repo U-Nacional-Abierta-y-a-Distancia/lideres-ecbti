@@ -9,26 +9,26 @@
 <meta name="description" content="Contacto de los líderes de programa de la Escuela de Ciencias Básicas, Tecnología e Ingeniería de la UNAD.">
 <title>Contacte al líder de su programa · ECBTI · UNAD</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=7aa7077d">
 </head>
 <body>
 <header><img src="logo-unad.png" width="447" height="78" alt="Universidad Nacional Abierta y a Distancia, acreditada en alta calidad"></header>
 <main>
 <section class="inicio">
-<h1>Su líder le atiende en línea</h1>
+<h1>Contacte a su líder de programa</h1>
 <p id="aviso">Escuela de Ciencias Básicas, Tecnología e Ingeniería.</p>
 <label for="programa">Seleccione su programa</label>
 <select id="programa" autocomplete="off"><option value="" disabled selected>Elegir programa</option></select>
 <noscript><p>Active JavaScript para ver los contactos, o consulte el directorio de la UNAD.</p></noscript>
 </section>
-<div aria-live="polite">
-<p id="error" hidden>No se pudieron cargar los contactos. Recargue la página o consulte el directorio de la UNAD.</p>
+<p id="resumen" class="solo-lector" role="status"></p>
+<p id="error" role="alert" hidden>No se pudieron cargar los contactos. Recargue la página o consulte el directorio de la UNAD.</p>
 <section id="contacto" hidden aria-labelledby="c-programa">
 <h2 id="c-programa"></h2>
 <p class="lider"><strong id="c-lider"></strong><span>Líder nacional del programa</span></p>
 <div class="datos">
 <h3>Datos obligatorios en su mensaje</h3>
-<ul><li>Nombre completo</li><li>Número de identificación</li><li>CEAD al que pertenece</li></ul>
+<ul><li>Nombre completo</li><li>Número de identificación</li><li>Centro al que pertenece (CEAD, CCAV o UDR)</li></ul>
 </div>
 <h3>Por correo</h3>
 <p>Escriba desde su correo institucional de estudiante, en Outlook, a:</p>
@@ -38,15 +38,14 @@
 <div id="teams">
 <h3>Por Teams</h3>
 <a class="boton" id="b-teams" target="_blank" rel="noopener noreferrer">Abrir chat en Teams</a>
-<p class="nota">Inicie sesión con su cuenta de estudiante.</p>
+<p class="nota">Necesita la aplicación de Teams y su cuenta de estudiante. Si no la tiene, escriba por correo.</p>
 </div>
 </section>
-</div>
 </main>
 <footer>
 <p>¿No encuentra su programa o no recibe respuesta? Consulte el <a href="https://directorio.unad.edu.co/">directorio de la UNAD</a>.</p>
 <p id="verificado"></p>
 </footer>
-<script src="app.js"></script>
+<script src="app.js?v=9b4fbf2c"></script>
 </body>
 </html>

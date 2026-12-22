@@ -22,9 +22,11 @@ function mostrar(p) {
   $("c-correo").replaceChildren(usuario, document.createElement("wbr"), `@${dominio}`); // Si no cabe, se parte antes de la @
   $("teams").hidden = !p.teams;
   // Teams puede omitir el mensaje inicial: los datos obligatorios también se muestran en la página.
-  const mensaje = `Cordial saludo. Soy estudiante de ${p.programa}.\nNombre completo: \nNúmero de identificación: \nCEAD: \nMi consulta es: `;
+  const mensaje = `Complete estos datos antes de enviar:\nCordial saludo. Soy estudiante de ${p.programa}.\nNombre completo: \nNúmero de identificación: \nCentro (CEAD, CCAV o UDR): \nMi consulta es: `;
   if (p.teams) $("b-teams").href = `https://teams.microsoft.com/l/chat/0/0?users=${encodeURIComponent(p.teams)}&message=${encodeURIComponent(mensaje)}`;
   else $("b-teams").removeAttribute("href");
+  const resumen = $("resumen"); // Frase corta para lectores de pantalla. No existe en copias guardadas de la versión anterior.
+  if (resumen) resumen.textContent = `${p.programa}. Líder: ${p.lider}.`;
   const c = $("contacto");
   c.classList.remove("entra");
   void c.offsetWidth;
@@ -62,13 +64,21 @@ async function iniciar() {
   if (inicial) { menu.value = inicial.id; mostrar(inicial); }
 }
 
+// Segundo método, para navegadores que niegan el permiso de copiar. Deja el correo seleccionado si también falla.
+function copiarSeleccion() {
+  const soloTexto = e => { e.clipboardData.setData("text/plain", $("c-correo").textContent); e.preventDefault(); };
+  getSelection().selectAllChildren($("c-correo"));
+  document.addEventListener("copy", soloTexto);
+  let copiado = false;
+  try { copiado = document.execCommand("copy"); } catch { /* No disponible: el estudiante copia a mano. */ }
+  document.removeEventListener("copy", soloTexto);
+  if (copiado) getSelection().removeAllRanges();
+  return copiado;
+}
+
 $("b-copiar").addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText($("c-correo").textContent);
-    $("copiar-estado").textContent = "Correo copiado.";
-  } catch {
-    getSelection().selectAllChildren($("c-correo"));
-    $("copiar-estado").textContent = "Correo seleccionado. Use la opción Copiar del celular.";
-  }
+  let copiado = true;
+  try { await navigator.clipboard.writeText($("c-correo").textContent); } catch { copiado = copiarSeleccion(); }
+  $("copiar-estado").textContent = copiado ? "Correo copiado." : "Correo seleccionado. Use la opción Copiar del celular.";
 });
 iniciar().catch(() => { $("error").hidden = false; });
