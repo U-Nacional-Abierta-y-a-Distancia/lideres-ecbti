@@ -48,17 +48,17 @@
       "id": "especializacion-en-ciencia-de-datos-y-analitica",
       "nivel": "Especialización",
       "programa": "Especialización en Ciencia de Datos y Analítica",
-      "lider": "Julio Eduardo Mejia",
+      "lider": "Jairo Felipe Ortiz Mosquera",
       "correo": "especializacion.cienciadedatos@unad.edu.co",
-      "teams": null
+      "teams": "jairof.ortiz@unad.edu.co"
     },
     {
       "id": "especializacion-en-gerencia-de-procesos-logisticos-en-redes-de-valor",
       "nivel": "Especialización",
       "programa": "Especialización en Gerencia de Procesos Logísticos en Redes de Valor",
-      "lider": "Woody Figueroa Peinado",
+      "lider": "Diana María Pereira Fernández",
       "correo": "especializacion.gplrv@unad.edu.co",
-      "teams": "woody.figueroa@unad.edu.co"
+      "teams": "diana.pereira@unad.edu.co"
     },
     {
       "id": "especializacion-en-redes-de-telecomunicaciones",
@@ -120,9 +120,9 @@
       "id": "ingenieria-en-inteligencia-artificial-y-ciencia-de-datos",
       "nivel": "Profesional",
       "programa": "Ingeniería en Inteligencia Artificial y Ciencia de Datos",
-      "lider": "Raúl Camacho Briñez",
+      "lider": "José Miguel Herrán Suárez",
       "correo": "ingeniera.iaycd@unad.edu.co",
-      "teams": "raul.camacho@unad.edu.co"
+      "teams": "jose.herran@unad.edu.co"
     },
     {
       "id": "ingenieria-industrial",
