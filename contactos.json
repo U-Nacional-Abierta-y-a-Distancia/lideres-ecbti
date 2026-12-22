@@ -1,0 +1,256 @@
+{
+  "verificado": "2026-12-22",
+  "receso": {
+    "ultimoDia": "2026-12-30",
+    "desde": "2026-12-31",
+    "regreso": null
+  },
+  "niveles": [
+    {
+      "nivel": "Profesional",
+      "titulo": "Pregrado profesional"
+    },
+    {
+      "nivel": "Tecnología",
+      "titulo": "Tecnologías"
+    },
+    {
+      "nivel": "Especialización",
+      "titulo": "Especializaciones"
+    },
+    {
+      "nivel": "Maestría",
+      "titulo": "Maestrías"
+    },
+    {
+      "nivel": "Doctorado",
+      "titulo": "Doctorado"
+    }
+  ],
+  "programas": [
+    {
+      "id": "diseno-industrial",
+      "nivel": "Profesional",
+      "programa": "Diseño Industrial",
+      "lider": "Mónica Yamile Burbano Criollo",
+      "correo": "diseno.industrial@unad.edu.co",
+      "teams": "monica.burbano@unad.edu.co"
+    },
+    {
+      "id": "doctorado-en-tecnologias-de-informacion",
+      "nivel": "Doctorado",
+      "programa": "Doctorado en Tecnologías de Información",
+      "lider": "Edna Rocio Bernal Monroy",
+      "correo": "doctorado.ti@unad.edu.co",
+      "teams": "edna.bernal@unad.edu.co"
+    },
+    {
+      "id": "especializacion-en-ciencia-de-datos-y-analitica",
+      "nivel": "Especialización",
+      "programa": "Especialización en Ciencia de Datos y Analítica",
+      "lider": "Julio Eduardo Mejia",
+      "correo": "especializacion.cienciadedatos@unad.edu.co",
+      "teams": null
+    },
+    {
+      "id": "especializacion-en-gerencia-de-procesos-logisticos-en-redes-de-valor",
+      "nivel": "Especialización",
+      "programa": "Especialización en Gerencia de Procesos Logísticos en Redes de Valor",
+      "lider": "Woody Figueroa Peinado",
+      "correo": "especializacion.gplrv@unad.edu.co",
+      "teams": "woody.figueroa@unad.edu.co"
+    },
+    {
+      "id": "especializacion-en-redes-de-telecomunicaciones",
+      "nivel": "Especialización",
+      "programa": "Especialización en Redes de Telecomunicaciones",
+      "lider": "Héctor Julián Parra Mogollón",
+      "correo": "especializacion.ngn@unad.edu.co",
+      "teams": "hector.parra@unad.edu.co"
+    },
+    {
+      "id": "especializacion-en-seguridad-informatica",
+      "nivel": "Especialización",
+      "programa": "Especialización en Seguridad Informática",
+      "lider": "Cesar Antonio Villamizar Nuñez",
+      "correo": "especializacion.seguridad@unad.edu.co",
+      "teams": "cesar.villamizar@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-de-alimentos",
+      "nivel": "Profesional",
+      "programa": "Ingeniería de Alimentos",
+      "lider": "Clara Isabel Sánchez Bernal",
+      "correo": "ingenieria.alimentos@unad.edu.co",
+      "teams": "clara.sanchez@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-de-sistemas",
+      "nivel": "Profesional",
+      "programa": "Ingeniería de Sistemas",
+      "lider": "Alexandra Aparicio Rodríguez",
+      "correo": "ingenieria.sistemas@unad.edu.co",
+      "teams": "alexandra.aparicio@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-de-telecomunicaciones",
+      "nivel": "Profesional",
+      "programa": "Ingeniería de Telecomunicaciones",
+      "lider": "Raúl Camacho Briñez",
+      "correo": "ingenieria.telecomunicaciones@unad.edu.co",
+      "teams": "raul.camacho@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-electronica",
+      "nivel": "Profesional",
+      "programa": "Ingeniería Electrónica",
+      "lider": "Mario Andrés Ramos Goyes",
+      "correo": "ingenieria.electronica@unad.edu.co",
+      "teams": "mario.ramos@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-en-energias",
+      "nivel": "Profesional",
+      "programa": "Ingeniería en Energías",
+      "lider": "Freddy Alexander Torres Payoma",
+      "correo": "ingenieria.energias@unad.edu.co",
+      "teams": "freddy.torres@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-en-inteligencia-artificial-y-ciencia-de-datos",
+      "nivel": "Profesional",
+      "programa": "Ingeniería en Inteligencia Artificial y Ciencia de Datos",
+      "lider": "Raúl Camacho Briñez",
+      "correo": "ingeniera.iaycd@unad.edu.co",
+      "teams": "raul.camacho@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-industrial",
+      "nivel": "Profesional",
+      "programa": "Ingeniería Industrial",
+      "lider": "Leonardo Alzate Ríos",
+      "correo": "ingenieria.industrial@unad.edu.co",
+      "teams": "leonardo.alzate@unad.edu.co"
+    },
+    {
+      "id": "ingenieria-multimedia",
+      "nivel": "Profesional",
+      "programa": "Ingeniería Multimedia",
+      "lider": "Juan Gabriel Cabrera Ortiz",
+      "correo": "ingenieria.multimedia@unad.edu.co",
+      "teams": "juang.cabrera@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-biotecnologia-alimentaria",
+      "nivel": "Maestría",
+      "programa": "Maestría en Biotecnología Alimentaria",
+      "lider": "Liliana Londoño Hernández",
+      "correo": "maestria.biotecnologia@unad.edu.co",
+      "teams": "liliana.londono@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-ciberseguridad",
+      "nivel": "Maestría",
+      "programa": "Maestría en Ciberseguridad",
+      "lider": "Sonia Ximena Moreno Molano",
+      "correo": "maestria.ciberseguridad@unad.edu.co",
+      "teams": "sonia.moreno@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-ciencia-de-datos-y-analitica",
+      "nivel": "Maestría",
+      "programa": "Maestría en Ciencia de Datos y Analítica",
+      "lider": "Isaac Camargo Freile",
+      "correo": "maestria.cienciadedatos@unad.edu.co",
+      "teams": "isaac.camargo@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-diseno-de-experiencia-de-usuario",
+      "nivel": "Maestría",
+      "programa": "Maestría en Diseño de Experiencia de Usuario",
+      "lider": "Camilo Andres Andrade Ojeda",
+      "correo": "maestria.disenoux@unad.edu.co",
+      "teams": "camilo.andrade@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-gerencia-de-proyectos",
+      "nivel": "Maestría",
+      "programa": "Maestría en Gerencia de proyectos",
+      "lider": "Concepcion Barreda Ramirez",
+      "correo": "maestria.proyectos@unad.edu.co",
+      "teams": "concepcion.barreda@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-gestion-de-tecnologia-de-informacion",
+      "nivel": "Maestría",
+      "programa": "Maestría en Gestión de Tecnología de Información",
+      "lider": "Roberto Mauricio Cárdenas Cárdenas",
+      "correo": "maestria.gestionti@unad.edu.co",
+      "teams": "roberto.cardenas@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-internet-de-las-cosas",
+      "nivel": "Maestría",
+      "programa": "Maestría en Internet de las Cosas",
+      "lider": "Diego Enrique Guzmán",
+      "correo": "maestria.iot@unad.edu.co",
+      "teams": "diego.guzman@unad.edu.co"
+    },
+    {
+      "id": "maestria-en-logistica-y-redes-de-valor",
+      "nivel": "Maestría",
+      "programa": "Maestría en Logística y Redes de Valor",
+      "lider": "Woody Figueroa Peinado",
+      "correo": "maestria.lrv@unad.edu.co",
+      "teams": "woody.figueroa@unad.edu.co"
+    },
+    {
+      "id": "tecnologia-en-automatizacion-electronica-industrial",
+      "nivel": "Tecnología",
+      "programa": "Tecnología en Automatización Electrónica Industrial",
+      "lider": "Joan Sebastian Bustos Miranda",
+      "correo": "tecnologia.automatizacion@unad.edu.co",
+      "teams": "joan.bustos@unad.edu.co"
+    },
+    {
+      "id": "tecnologia-en-calidad-alimentaria",
+      "nivel": "Tecnología",
+      "programa": "Tecnología en Calidad Alimentaria",
+      "lider": "July Constanza Perdomo Cerquera",
+      "correo": "tecnologia.calidad@unad.edu.co",
+      "teams": "july.perdomo@unad.edu.co"
+    },
+    {
+      "id": "tecnologia-en-desarrollo-de-software",
+      "nivel": "Tecnología",
+      "programa": "Tecnología en Desarrollo de Software",
+      "lider": "José Miguel Herrán Suárez",
+      "correo": "tecnologia.software@unad.edu.co",
+      "teams": "jose.herran@unad.edu.co"
+    },
+    {
+      "id": "tecnologia-en-gestion-de-redes-inalambricas",
+      "nivel": "Tecnología",
+      "programa": "Tecnología en Gestión de Redes Inalámbricas",
+      "lider": "María Alejandra López Hurtado",
+      "correo": "tecnologia.gestionredes@unad.edu.co",
+      "teams": "alejandra.lopez@unad.edu.co"
+    },
+    {
+      "id": "tecnologia-en-logistica-industrial",
+      "nivel": "Tecnología",
+      "programa": "Tecnología en Logística Industrial",
+      "lider": "Diana María Pereira Fernández",
+      "correo": "tecnologia.logistica@unad.edu.co",
+      "teams": "diana.pereira@unad.edu.co"
+    },
+    {
+      "id": "tecnologia-en-produccion-de-audio",
+      "nivel": "Tecnología",
+      "programa": "Tecnología en Producción de Audio",
+      "lider": "Luis Montañez Carrillo",
+      "correo": "tecnologia.audio@unad.edu.co",
+      "teams": "luis.montanez@unad.edu.co"
+    }
+  ]
+}
