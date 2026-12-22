@@ -3,7 +3,7 @@
 [hidden]{display:none!important}
 .solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 html{-webkit-text-size-adjust:100%}
-body{font:400 1.0625rem/1.5 "Open Sans",system-ui,sans-serif;min-height:100dvh}
+body{font:400 1.0625rem/1.5 "Open Sans",system-ui,sans-serif;min-height:100dvh;overflow-wrap:break-word}
 header img{display:block;width:min(100%,300px);height:auto}
 h1{text-wrap:balance;letter-spacing:-.02em;line-height:1.15}
 label{display:block;font-weight:600}
@@ -20,11 +20,12 @@ header img{margin:auto}
 main,footer{width:100%;max-width:560px;margin-inline:auto;padding:0 24px}
 main{flex:1}
 .inicio{padding:36px 0 28px}
-h1{font-size:2.625rem;font-weight:800;line-height:1.05}
+h1{font-size:min(2.625rem,17vw);font-weight:800;line-height:1.05}
 #aviso{margin:16px 0 32px;font-size:1.125rem}
 .receso #aviso{background:#0a3657;border-radius:10px;padding:14px 16px}
 label{margin-bottom:8px}
 select{background-color:#fff;border:0;color:#12212e;min-height:64px}
+#no-encontrado{margin-top:12px}
 #contacto{padding:4px 0 8px}
 h2{font-size:1.5rem;font-weight:700;line-height:1.25}
 .lider{margin-top:12px}.lider strong{display:block;font-size:1.1875rem}

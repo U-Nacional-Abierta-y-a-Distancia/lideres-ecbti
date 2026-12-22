@@ -51,17 +51,24 @@ async function iniciar() {
     menu.append(grupo);
   }
   const buscar = (id) => datos.programas.find((p) => p.id === id);
+  const noEncontrado = $("no-encontrado"); // No existe en copias guardadas de la versión anterior.
+  let conTeclado = false;
+  menu.addEventListener("keydown", () => { conTeclado = true; });
+  menu.addEventListener("pointerdown", () => { conTeclado = false; });
   menu.addEventListener("change", () => {
     mostrar(buscar(menu.value));
-    // En pantallas bajas, sube la página para que los botones queden a la vista.
-    if ($("contacto").getBoundingClientRect().bottom > innerHeight) {
+    if (noEncontrado) noEncontrado.hidden = true;
+    // En pantallas bajas, sube la página para que los botones queden a la vista. Con el teclado no: saltaría en cada flecha.
+    if (!conTeclado && $("contacto").getBoundingClientRect().bottom > innerHeight) {
       const quieto = matchMedia("(prefers-reduced-motion:reduce)").matches;
       menu.scrollIntoView({ behavior: quieto ? "auto" : "smooth", block: "start" });
     }
     history.replaceState(null, "", `?programa=${menu.value}`);
   });
-  const inicial = buscar(new URLSearchParams(location.search).get("programa"));
+  const pedido = new URLSearchParams(location.search).get("programa");
+  const inicial = buscar(pedido);
   if (inicial) { menu.value = inicial.id; mostrar(inicial); }
+  else if (pedido && noEncontrado) noEncontrado.hidden = false;
 }
 
 // Segundo método, para navegadores que niegan el permiso de copiar. Deja el correo seleccionado si también falla.
@@ -81,4 +88,6 @@ $("b-copiar").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText($("c-correo").textContent); } catch { copiado = copiarSeleccion(); }
   $("copiar-estado").textContent = copiado ? "Correo copiado." : "Correo seleccionado. Use la opción Copiar del celular.";
 });
-iniciar().catch(() => { $("error").hidden = false; });
+const verError = (si) => { $("error").hidden = !si; };
+const espera = setTimeout(verError, 10000, true); // Si los contactos llegan después, el error se quita.
+iniciar().then(() => verError(false), () => verError(true)).finally(() => clearTimeout(espera));
