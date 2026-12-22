@@ -27,12 +27,16 @@ select{background-color:#fff;border:0;color:#12212e;min-height:64px}
 #contacto{padding:4px 0 8px}
 h2{font-size:1.5rem;font-weight:700;line-height:1.25}
 .lider{margin-top:12px}.lider strong{display:block;font-size:1.1875rem}
-.acciones{margin-top:24px;display:grid;gap:12px}
+h3{font-size:1.0625rem;font-weight:700;margin-top:24px}
+.datos{margin-top:20px;background:#0a3657;border-radius:10px;padding:14px 16px}
+.datos h3{margin:0 0 4px;color:#ffc02e}
+.datos ul{padding-left:20px}
+#c-correo{margin:4px 0 12px;font-size:1.125rem;font-weight:700}
+#b-teams{margin-top:8px}
 .principal{background:#ffc02e;color:#0c2c47;min-height:64px;font-size:1.1875rem}.principal:hover{background:#ffd062}
 #b-teams{border-color:#fff;color:#fff}
-.nota{font-size:.9375rem}
-.copia{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
-#b-copiar{min-height:48px;padding:0 8px;background:none;border:0;font:600 1rem "Open Sans",sans-serif;color:#fff;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.nota{font-size:.9375rem;margin-top:8px}
+.nota:empty{margin:0}
 footer{padding-block:28px 36px;font-size:.9375rem;display:grid;gap:8px}
 a{color:#fff}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}

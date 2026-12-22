@@ -17,7 +17,7 @@ Todos los contactos están en `contactos.json`.
    - `teams`: correo institucional individual del líder. El del programa no sirve. Si no lo tiene, escriba `null`, sin comillas, y el botón desaparece.
 4. Si revisó todos los contactos, cambie `verificado` por la fecha de hoy (`AAAA-MM-DD`). Si cambió solo uno, no la toque.
 5. Pulse **Commit changes**. La página se actualiza en unos minutos.
-6. Abra la página, elija el programa y pruebe los dos botones.
+6. Abra la página, elija el programa, copie el correo y pruebe el botón de Teams.
 
 No cambie los `id`: forman parte de los enlaces de cada programa.
 

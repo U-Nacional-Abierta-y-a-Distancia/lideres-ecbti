@@ -20,10 +20,10 @@ function mostrar(p) {
   $("c-lider").textContent = p.lider;
   const [usuario, dominio] = p.correo.split("@");
   $("c-correo").replaceChildren(usuario, document.createElement("wbr"), `@${dominio}`); // Si no cabe, se parte antes de la @
-  const cuerpo = `Cordial saludo.\r\n\r\nSoy estudiante de ${p.programa}.\r\n\r\nNombre completo: \r\nCentro: \r\nMi consulta es: \r\n\r\nGracias.`;
-  $("b-correo").href = `mailto:${p.correo}?subject=${encodeURIComponent(`Consulta de estudiante: ${p.programa}`)}&body=${encodeURIComponent(cuerpo)}`;
-  $("b-teams").hidden = $("n-teams").hidden = !p.teams;
-  if (p.teams) $("b-teams").href = `https://teams.microsoft.com/l/chat/0/0?users=${encodeURIComponent(p.teams)}`;
+  $("teams").hidden = !p.teams;
+  // Teams puede omitir el mensaje inicial: los datos obligatorios también se muestran en la página.
+  const mensaje = `Cordial saludo. Soy estudiante de ${p.programa}.\nNombre completo: \nNúmero de identificación: \nCEAD: \nMi consulta es: `;
+  if (p.teams) $("b-teams").href = `https://teams.microsoft.com/l/chat/0/0?users=${encodeURIComponent(p.teams)}&message=${encodeURIComponent(mensaje)}`;
   else $("b-teams").removeAttribute("href");
   const c = $("contacto");
   c.classList.remove("entra");

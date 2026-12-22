@@ -26,15 +26,22 @@
 <section id="contacto" hidden aria-labelledby="c-programa">
 <h2 id="c-programa"></h2>
 <p class="lider"><strong id="c-lider"></strong><span>Líder nacional del programa</span></p>
-<div class="acciones">
-<a class="boton principal" id="b-correo">Escribir correo</a>
-<a class="boton" id="b-teams" target="_blank" rel="noopener noreferrer">Abrir chat en Teams</a>
-<p id="n-teams" class="nota">Para el chat, inicie sesión con su cuenta de estudiante.</p>
+<div class="datos">
+<h3>Datos obligatorios en su mensaje</h3>
+<ul><li>Nombre completo</li><li>Número de identificación</li><li>CEAD al que pertenece</li></ul>
 </div>
-<div class="copia"><span id="c-correo"></span><button type="button" id="b-copiar" aria-label="Copiar correo">Copiar</button></div>
+<h3>Por correo</h3>
+<p>Escriba desde su correo institucional de estudiante, en Outlook, a:</p>
+<p id="c-correo"></p>
+<button type="button" class="boton principal" id="b-copiar">Copiar correo del programa</button>
+<p id="copiar-estado" class="nota" role="status"></p>
+<div id="teams">
+<h3>Por Teams</h3>
+<a class="boton" id="b-teams" target="_blank" rel="noopener noreferrer">Abrir chat en Teams</a>
+<p class="nota">Inicie sesión con su cuenta de estudiante.</p>
+</div>
 </section>
 </div>
-<p id="copiar-estado" class="nota" role="status"></p>
 </main>
 <footer>
 <p>¿No encuentra su programa o no recibe respuesta? Consulte el <a href="https://directorio.unad.edu.co/">directorio de la UNAD</a>.</p>
